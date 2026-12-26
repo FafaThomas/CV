@@ -1,0 +1,157 @@
+/* The QuackStation5 project in the Portfolio section. Colors come from its logo. */
+.qs5 {
+    --qs5-green: #35c746;
+    --qs5-glow: #4cf07a;
+    --qs5-gray: #c3c9ce;
+    width: 100%;
+    margin-top: 10px;
+    padding: 28px;
+    border-radius: 12px;
+    background: #000;
+    color: #fff;
+    line-height: 1.5;
+}
+
+.qs5-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.qs5-screen {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #000;
+}
+
+.qs5-screen img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: opacity 0.45s;
+}
+
+.qs5-screen .qs5-boot {
+    inset: 20% 0;
+    height: 60%;
+    opacity: 0;
+}
+
+.qs5-screen.is-booting .qs5-boot { opacity: 1; }
+.qs5-screen.is-booting .qs5-shot { opacity: 0; }
+
+/* Like the launcher's own library: the chosen one is large, the rest wait beside it. */
+.qs5-strip {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    height: 112px;
+    margin-top: 14px;
+}
+
+.qs5-strip button {
+    flex: 0 0 auto;
+    width: 96px;
+    aspect-ratio: 16 / 9;
+    padding: 0;
+    overflow: hidden;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background: #23272c;
+    cursor: pointer;
+    transition: width 0.25s;
+}
+
+.qs5-strip button[aria-pressed="true"] {
+    width: 190px;
+    border-color: var(--qs5-green);
+    box-shadow: 0 0 16px rgba(76, 240, 122, 0.55);
+}
+
+.qs5-strip button:hover { border-color: var(--qs5-green); }
+
+.qs5-strip img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.qs5-caption {
+    margin-top: 12px;
+    color: var(--qs5-gray);
+}
+
+.qs5-about {
+    display: grid;
+    grid-template-columns: 5fr 6fr;
+    gap: 24px 56px;
+    margin-top: 36px;
+}
+
+.qs5 h2 {
+    margin-bottom: 10px;
+    font-size: 42px;
+    line-height: 1.1;
+}
+
+.qs5-pitch { font-size: 18px; }
+
+.qs5-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 24px 0 14px;
+}
+
+.qs5-actions a {
+    padding: 12px 20px;
+    border: 2px solid var(--qs5-green);
+    border-radius: 24px;
+    color: #fff;
+    font-weight: 700;
+}
+
+.qs5-actions a.qs5-download {
+    background: var(--qs5-green);
+    color: #000;
+}
+
+.qs5-actions a:hover { border-color: #fff; }
+
+.qs5 a:focus-visible,
+.qs5 button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+.qs5-small {
+    color: var(--qs5-gray);
+    font-size: 14px;
+}
+
+.qs5-facts dt { font-weight: 700; font-size: 17px; }
+
+.qs5-facts dd {
+    margin-bottom: 18px;
+    color: var(--qs5-gray);
+}
+
+.qs5-legal { margin-top: 20px; }
+
+section.Portfolio { scroll-margin-top: 70px; }
+
+@media (max-width: 900px) {
+    .qs5 { padding: 16px; }
+    .qs5-about { grid-template-columns: 1fr; margin-top: 24px; }
+    .qs5 h2 { font-size: 32px; }
+    .qs5-strip { height: 48px; gap: 6px; }
+    .qs5-strip button { flex: 1 1 0; width: auto; height: 38px; min-width: 0; aspect-ratio: auto; }
+    .qs5-strip button[aria-pressed="true"] { flex-grow: 2; width: auto; height: 46px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .qs5-screen img, .qs5-strip button { transition: none; }
+}

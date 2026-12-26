@@ -2,8 +2,9 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener("click", function(e){
         e.preventDefault();
 
-        document.querySelector(this.getAttribute("href")).scrollIntoView({
-            behavior : "smooth", block : "center"
+        const section = document.querySelector(this.getAttribute("href"));
+        section.scrollIntoView({
+            behavior : "smooth", block : section.offsetHeight > window.innerHeight ? "start" : "center"
         });
     },true);
 });

@@ -8,6 +8,7 @@
 <link rel="icon" href="images\pngwing.com (1).png" type="image/icon type">
 <link rel="stylesheet" href="index.css">
 <link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="quackstation5.css">
 
 <!--For Debug-->
 <!--
@@ -86,9 +87,54 @@
                 </div>
             </section>
             <section class="Portfolio" id="Portfolio">
-                <h3 class="Construction"> Portfolio </h3>
-                <img class="Construction" src="images\pngwing.com (15).png">
-                <p class="Construction"> Sorry! This area is still under construction. </p>
+                <h3> Portfolio </h3>
+                <article class="qs5">
+                    <div class="qs5-inner">
+                        <div class="qs5-screen">
+                            <img class="qs5-shot" src="images/quackstation5/library.jpg" alt="The library with OpenTTD selected and its artwork filling the screen">
+                            <img class="qs5-boot" data-src="images/quackstation5/logo-animation.gif" alt="">
+                        </div>
+                        <div class="qs5-strip" role="group" aria-label="QuackStation5 screenshots">
+                            <button type="button" aria-pressed="true" data-caption="The library: the chosen game sits large on the left, and its artwork or trailer fills the screen.">
+                                <img src="images/quackstation5/library.jpg" alt="The library with OpenTTD selected and its artwork filling the screen">
+                            </button>
+                            <button type="button" aria-pressed="false" data-caption="Launching: the cover takes over until the game appears, hiding any store windows behind it.">
+                                <img src="images/quackstation5/launching.jpg" alt="The cover of Battle for Wesnoth in the center while the game starts">
+                            </button>
+                            <button type="button" aria-pressed="false" data-caption="Search: an on-screen keyboard, so there is nothing to reach for.">
+                                <img src="images/quackstation5/search.jpg" alt="An on-screen keyboard above the library">
+                            </button>
+                            <button type="button" aria-pressed="false" data-caption="Browsing: descriptions, covers and backgrounds are filled in from Steam.">
+                                <img src="images/quackstation5/library-supertux.jpg" alt="The library with SuperTux selected">
+                            </button>
+                            <button type="button" aria-pressed="false" data-caption="Power menu: sleep, restart or shut down the PC from the couch.">
+                                <img src="images/quackstation5/power-menu.jpg" alt="A menu with exit, sleep, restart and shut down">
+                            </button>
+                        </div>
+                        <p class="qs5-caption" aria-live="polite">The library: the chosen game sits large on the left, and its artwork or trailer fills the screen.</p>
+
+                        <div class="qs5-about">
+                            <div>
+                                <h2>QuackStation5</h2>
+                                <p class="qs5-pitch">A game launcher that makes a Windows PC feel like a console. Once it is open, everything is done with a controller, from finding a game to shutting down the PC.</p>
+                                <div class="qs5-actions">
+                                    <a class="qs5-download" href="https://gitlab.com/personal-group9655535/quackstation5/-/releases/v1.0.0/downloads/QuackStation5-Setup-1.0.0.0.exe">Download for Windows</a>
+                                    <a href="https://gitlab.com/personal-group9655535/quackstation5" target="_blank" rel="noopener">View the code</a>
+                                </div>
+                                <p class="qs5-small">Free, 106 MB. Needs 64-bit Windows 10 or 11 and an Xbox-compatible controller. The installer is not signed, so Windows may ask you to confirm: choose More info, then Run anyway.</p>
+                            </div>
+                            <dl class="qs5-facts">
+                                <dt>One library for every store</dt>
+                                <dd>Finds installed games from Steam, Epic, Ubisoft Connect, the EA app and GOG, plus any folder you choose.</dd>
+                                <dt>Gets out of the game's way</dt>
+                                <dd>When a game starts, memory in use drops from 356 MB to 16 MB and processor use to 0.03%, measured on a Ryzen 5 5600.</dd>
+                                <dt>Built with</dt>
+                                <dd>C#, .NET 8, WPF, LibVLC for video, and Inno Setup for the installer.</dd>
+                            </dl>
+                        </div>
+                        <p class="qs5-small qs5-legal">An independent fan project, not affiliated with, endorsed by or sponsored by Sony Interactive Entertainment. The screenshots show open-source games on Steam, whose artwork belongs to their creators.</p>
+                    </div>
+                </article>
             </section>
             <section class="TechnicalSkills" id="TechnicalSkills">
 
@@ -275,27 +321,9 @@
                         </div>
                         
                         <div class="tag">
-                            <img class="tag" src="images\pngwing.com (18).png">
-                            <h4>Age:</h4>
-                            <h2> 24 </h2>
-                        </div>
-                        
-                        <div class="tag">
                             <img class="tag" src="images\pngwing.com (19).png">
                             <h4>Sex:</h4>
                             <h2> Male </h2>
-                        </div>
-                        
-                        <div class="tag">
-                            <img class="tag" src="images\pngwing.com (20).png">
-                            <h4>Birthday:</h4>
-                            <h2> 01/19/1998 </h2>
-                        </div>
-                        
-                        <div class="tag">
-                            <img class="tag" src="images\pngwing.com (21).png">
-                            <h4>Address:</h4>
-                            <h2> Unit 217, Amio Property, Signal Corps Subdivision, Cainta Rizal </h2>
                         </div>
                         
 
@@ -349,6 +377,7 @@
     </div>
     
     <script src="content.js"></script>
+    <script src="quackstation5.js"></script>
 
 </body>
 
